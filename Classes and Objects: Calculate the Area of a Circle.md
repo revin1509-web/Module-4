@@ -1,19 +1,29 @@
-# Classes and Objects in Python: Calculate the Area of a Circle
+# Conditional Statements in Python: Even or Odd Checker
 
 ## 🎯 Aim
-To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
+To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
 
 ## 🧠 Algorithm
-1. **Get user input**: Take the radius of the circle as input from the user.
-2. **Define the class**: Create a class named `cse`.
-3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
-   Area = pi *r^2 
-4. **Execute the program**: Create an object of the class and call the method with the radius value.
+1. Get an input from the user.
+2. Convert the input to an integer and store it in a variable `a`.
+3. Use the modulo operator `%` to check if `a % 2 == 0`.
+   - If true, print `"EVEN"`.
+   - Else, print `"ODD"`.
+4. End the program.
 
 ## 🧾 Program
+a = int(input())
 
-Add code here
+if a % 2 == 0:
 
+    print("EVEN")
+
+else:
+
+    print("ODD")
 ## Output
+<img width="380" height="195" alt="image" src="https://github.com/user-attachments/assets/e0401755-8f46-4940-b12c-cb32753457a5" />
+
 
 ## Result
+Thus the program was successfully executed and obtained the result
